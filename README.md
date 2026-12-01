@@ -19,7 +19,7 @@ sudo pacman -U t2fanrd-git-*.pkg.tar.zst
 ### Option 2: Build from Source
 
 ```bash
-git clone https://github.com
+git clone https://github.com/UncleZI/t2fanrd-arch
 cd t2fanrd-arch
 makepkg -si
 ```
