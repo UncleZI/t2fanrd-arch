@@ -39,5 +39,6 @@ On first launch, `t2fanrd` generates a default configuration file at `/etc/t2fan
 ![Fan Curve](Fan%20Curve.png)
 
 ## Credits
-- [sharpenedblade/t2fanrd](https://github.com/sharpenedblade/t2fanrd) for the Rust implementation of the T2 fan daemon.
-- [NoaHimesaka1873/t2fand](https://github.com/NoaHimesaka1873/t2fand) for the original daemon concept and fan curve documentation.
+- [sharpenedblade/t2fanrd](https://github.com/sharpenedblade/T2FanRD) for maintaining the active Rust fork compatible with modern `macsmc_hwmon`.
+- [GnomedDev/T2FanRD](https://github.com/GnomedDev/T2FanRD) for the original Rust rewrite of the T2 fan daemon (now archived).
+- [NoaHimesaka1873/t2fand](https://github.com/NoaHimesaka1873/t2fand) for the original PKGBUILD structure.
